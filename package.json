@@ -25,7 +25,7 @@
     "openclaw.plugin.json"
   ],
   "openclaw": {
-    "id": "openclaw-qqbot-dulo",
+    "id": "openclaw-qqbot-duo",
     "extensions": [
       "./preload.cjs"
     ],

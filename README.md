@@ -4,7 +4,7 @@ OpenClaw QQ Bot 通道插件的增强补丁版，基于 [`@tencent-connect/openc
 
 修复官方版在群聊场景下的图片丢失、消息格式混乱等问题，并优化了历史消息注入方式以降低 token 消耗。
 
-插件 ID：`openclaw-qqbot-dulo`（与官方版 `openclaw-qqbot` 互不冲突，可并存）。
+插件 ID：`openclaw-qqbot-duo`（与官方版 `openclaw-qqbot` 互不冲突，可并存）。
 
 ## 补丁内容
 
@@ -32,7 +32,7 @@ openclaw plugins install ./openclaw-qqbot-patched-2.0.1.tgz
 {
   "plugins": {
     "entries": {
-      "openclaw-qqbot-dulo": {
+      "openclaw-qqbot-duo": {
         "enabled": true
       }
     }
