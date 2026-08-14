@@ -58,4 +58,12 @@ npm run build
 
 ## 许可证
 
-MIT
+**MIT**（上游）+ 补丁附加条款：
+
+- 上游代码与素材：MIT，Copyright (c) 2026 sliverp, Tencent Connect
+- 本补丁版（patches/、src/ 新增改动、dist/ 补丁产物）：**禁止商业用途**；
+  **传播、修改、再分发时必须标注补丁作者**
+
+补丁作者：**Kyria**（GitHub: [Khriaaaa](https://github.com/Khriaaaa)），与朵儿（Duoer）协作完成。
+
+完整条款见 [LICENSE](LICENSE)。

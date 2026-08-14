@@ -20,3 +20,20 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## 补丁版附加条款（Patched Version Additional Terms）
+
+本仓库 `openclaw-qqbot-patched` 为基于官方 `@tencent-connect/openclaw-qqbot` 的补丁增强版。
+除上述上游 MIT 许可外，补丁部分（patches/、src/ 中相对官方新增的改动、以及 dist/ 中应用补丁后的产物）
+须额外遵守以下条款：
+
+1. **禁止商用**：补丁版（含补丁本身及应用补丁后的任何分发物）不得用于任何商业用途、
+   商业服务或盈利性项目。
+2. **传播须标注作者**：任何对补丁版的复制、修改、再分发，必须保留本声明，
+   并显著标注补丁作者来源。
+
+补丁作者：Kyria（GitHub: Khriaaaa），与朵儿（Duoer）协作完成。
+
+若后续补丁作者声明变更，以仓库 README 中「许可证」章节的最新署名为准。

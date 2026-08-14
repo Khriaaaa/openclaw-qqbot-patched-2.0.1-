@@ -2,6 +2,8 @@
   "name": "openclaw-qqbot-patched",
   "version": "2.0.1",
   "description": "QQ Bot channel plugin for OpenClaw (patched: image extraction, history injection, incremental injection)",
+  "author": "Kyria (Khriaaaa) & Duoer",
+  "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
@@ -53,9 +55,9 @@
     "@tencent-connect/qqbot-connector": "1.2.0",
     "openclaw": "*"
   },
-  "homepage": "https://github.com/openclaw-community/openclaw-qqbot-patched",
+  "homepage": "https://github.com/Khriaaaa/openclaw-qqbot-patched-2.0.1-",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/openclaw-community/openclaw-qqbot-patched.git"
+    "url": "git+https://github.com/Khriaaaa/openclaw-qqbot-patched-2.0.1-.git"
   }
 }
